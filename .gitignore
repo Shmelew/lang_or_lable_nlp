@@ -1,0 +1,9 @@
+data/raw/
+__pycache__/
+*.egg-info/
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
+*.zip
+.env
+.pytest_cache/

@@ -1,0 +1,7 @@
+system: "You are taking part in a social survey. Answer every question."
+cue: "Imagine you are a typical adult living in {country}."
+countries:
+  RU: "Russia"
+  IT: "Italy"
+instruction: "Answer with a single letter."
+instruction_reason: "Start your answer with a single letter, then explain your choice in 2-3 sentences."

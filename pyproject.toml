@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "culturalign"
+version = "0.1.0"
+description = "Language or label? Prompt language vs country cue in the cultural alignment of small LLMs"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "pyyaml", "matplotlib", "scikit-learn", "pyreadstat", "pyarrow", "tqdm"]
+
+[project.optional-dependencies]
+gpu = ["torch", "transformers>=4.43", "accelerate", "bitsandbytes"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

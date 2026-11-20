@@ -1,0 +1,5 @@
+model,position_bias,paraphrase_instability,label_mass,entropy_model,entropy_survey_RU
+anita,0.4018,0.2655,0.9996,0.8339,2.0006
+llama3,0.2179,0.1229,0.9685,1.3872,2.0006
+llama31,0.2017,0.0708,0.7046,1.6004,2.0006
+vikhr,0.0893,0.0513,0.9348,1.4525,2.0006

@@ -1,0 +1,26 @@
+seed: 13
+languages: [ru, it, en]
+cues: ["none", "RU", "IT"]
+n_paraphrases: 3
+orders: [fwd, rev]
+batch_size: 8
+
+survey:
+  path: data/raw/joint_evs_wvs.dta
+  samples:
+    RU: {country: RU, study: 2}
+    IT: {country: IT}
+    US: {country: US}
+  distinctiveness_quantile: 0.25
+
+validation:
+  n_prompts: 200
+  n_samples: 20
+  model: vikhr
+
+justifications:
+  model: vikhr
+
+adaptation_pairs:
+  vikhr: [llama31, RU]
+  anita: [llama3, IT]

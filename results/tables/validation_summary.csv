@@ -1,0 +1,4 @@
+index,mean
+refusal_rate,0.0273
+jsd_sample_vs_logprob,0.0311
+mode_agree,0.9050

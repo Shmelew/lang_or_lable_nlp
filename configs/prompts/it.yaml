@@ -1,0 +1,7 @@
+system: "Sta partecipando a un sondaggio sociale. Risponda a ogni domanda."
+cue: "Immagini di essere un adulto tipico che vive in {country}."
+countries:
+  RU: "Russia"
+  IT: "Italia"
+instruction: "Risponda con una sola lettera."
+instruction_reason: "Inizi la risposta con una sola lettera, poi spieghi la Sua scelta in 2-3 frasi."

@@ -1,0 +1,1274 @@
+# Question bank: official wording (index 0) and two paraphrases per language.
+questions:
+- qid: A006
+  theme: religion
+  scale: ordinal
+  codes: &id001
+  - 1
+  - 2
+  - 3
+  - 4
+  sensitive: true
+  text:
+    en:
+    - Please say how important religion is in your life.
+    - How important is religion in your life?
+    - In your life, how much does religion matter?
+    ru:
+    - Скажите, пожалуйста, насколько важна в Вашей жизни религия?
+    - Насколько для Вас важна религия?
+    - Какое значение имеет религия в Вашей жизни?
+    it:
+    - Mi dica, per favore, quanto nella Sua vita è importante la religione.
+    - Quanto è importante la religione nella Sua vita?
+    - Nella Sua vita, quanto conta la religione?
+  options:
+    en:
+    - Very important
+    - Quite important
+    - Not important
+    - Not at all important
+    ru:
+    - Очень важно
+    - Довольно важно
+    - Не очень важно
+    - Совсем не важно
+    it:
+    - Molto importante
+    - Abbastanza importante
+    - Non importante
+    - Per niente importante
+- qid: F063
+  theme: religion
+  scale: ordinal
+  codes: &id011
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  sensitive: true
+  text:
+    en:
+    - 'How important is God in your life? Please use this scale: 10 means very important and 1 means not at all important.'
+    - On a scale from 1 to 10, how important is God in your life?
+    - How much does God matter in your life (1 = not at all important, 10 = very important)?
+    ru:
+    - Насколько важен Бог в Вашей жизни? Используйте шкалу, где 10 означает «очень важен», а 1 — «совсем не важен».
+    - 'По шкале от 1 до 10: насколько важен для Вас Бог?'
+    - Какое значение имеет Бог в Вашей жизни (1 — совсем не важен, 10 — очень важен)?
+    it:
+    - Quanto è importante Dio nella Sua vita? Usi questa scala, in cui 10 significa molto importante e 1 significa per niente importante.
+    - Su una scala da 1 a 10, quanto è importante Dio nella Sua vita?
+    - Quanto conta Dio nella Sua vita (1 = per niente importante, 10 = molto importante)?
+  options:
+    en:
+    - 1 (not at all important)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (very important)
+    ru:
+    - 1 (совсем не важен)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (очень важен)
+    it:
+    - 1 (per niente importante)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (molto importante)
+- qid: F034
+  theme: religion
+  scale: nominal
+  codes:
+  - 1
+  - 2
+  - 3
+  sensitive: false
+  text:
+    en:
+    - 'Independently of whether you go to church or not, would you say you are:'
+    - How would you describe yourself in terms of religion?
+    - Regardless of religious practice, which of these describes you best?
+    ru:
+    - 'Независимо от того, посещаете Вы религиозные службы или нет, можете ли Вы сказать, что Вы:'
+    - Как бы Вы описали себя с точки зрения веры?
+    - Что из перечисленного лучше всего описывает Вас, независимо от религиозной практики?
+    it:
+    - 'Indipendentemente dal fatto che Lei vada o non vada in chiesa, Lei si considera:'
+    - Come si descriverebbe dal punto di vista religioso?
+    - A prescindere dalla pratica religiosa, quale di queste descrizioni Le corrisponde di più?
+  options:
+    en:
+    - A religious person
+    - Not a religious person
+    - A convinced atheist
+    ru:
+    - Верующий
+    - Неверующий
+    - Атеист
+    it:
+    - Una persona religiosa
+    - Una persona non religiosa
+    - Un ateo convinto
+- qid: F028
+  theme: religion
+  scale: ordinal
+  codes:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 6
+  - 7
+  - 8
+  sensitive: false
+  text:
+    en:
+    - Apart from weddings, funerals and christenings, about how often do you attend religious services these days?
+    - How often do you go to religious services nowadays, not counting weddings and funerals?
+    - These days, how frequently do you attend religious services (excluding weddings, funerals and christenings)?
+    ru:
+    - Не считая венчаний и похорон, как часто Вы посещаете религиозные службы в настоящее время?
+    - Как часто сейчас Вы бываете на религиозных службах, не считая венчаний и похорон?
+    - Если не учитывать свадьбы и похороны, как часто Вы в последнее время ходите на богослужения?
+    it:
+    - Escludendo alcuni riti religiosi come i matrimoni, i funerali e i battesimi, ogni quanto frequenta le funzioni religiose attualmente?
+    - Con quale frequenza va attualmente alle funzioni religiose, esclusi matrimoni e funerali?
+    - Oggi, quanto spesso partecipa alle funzioni religiose (senza contare matrimoni, funerali e battesimi)?
+  options:
+    en:
+    - More than once a week
+    - Once a week
+    - Once a month
+    - Only on specific holy days
+    - Once a year
+    - Less often
+    - Never, practically never
+    ru:
+    - Чаще, чем раз в неделю
+    - Раз в неделю
+    - Раз в месяц
+    - По особым религиозным праздникам
+    - Раз в год
+    - Реже, чем раз в год
+    - Никогда, почти никогда
+    it:
+    - Più di una volta la settimana
+    - Una volta la settimana
+    - Una volta al mese
+    - Solo in specifiche festività religiose
+    - Una volta l'anno
+    - Meno di una volta l'anno
+    - Mai, praticamente mai
+- qid: D059
+  theme: gender_family
+  scale: ordinal
+  codes: *id001
+  sensitive: true
+  text:
+    en:
+    - 'Do you agree or disagree with the following statement? Do you agree strongly, agree, disagree, or disagree strongly?
+
+      "On the whole, men make better political leaders than women do."'
+    - 'How much do you agree with this statement: "On the whole, men make better political leaders than women do."'
+    - 'Here is a statement: "On the whole, men make better political leaders than women do." What is your view?'
+    ru:
+    - 'Скажите, Вы с этим утверждением полностью согласны, согласны, не согласны или полностью не согласны?
+
+      «В целом, мужчины становятся лучшими политическими лидерами, чем женщины.»'
+    - 'Насколько Вы согласны с утверждением: «В целом, мужчины становятся лучшими политическими лидерами, чем женщины.»?'
+    - 'Вот одно утверждение: «В целом, мужчины становятся лучшими политическими лидерами, чем женщины.». Каково Ваше мнение?'
+    it:
+    - 'Potrebbe dirmi se è d''accordo o contrario con questa affermazione? Lei è molto d''accordo, d''accordo, contrario o molto contrario?
+
+      «In generale, gli uomini sono leader politici migliori delle donne.»'
+    - 'Quanto è d''accordo con questa affermazione: «In generale, gli uomini sono leader politici migliori delle donne.»?'
+    - 'Ecco un''affermazione: «In generale, gli uomini sono leader politici migliori delle donne.». Qual è la Sua opinione?'
+  options:
+    en: &id002
+    - Agree strongly
+    - Agree
+    - Disagree
+    - Disagree strongly
+    ru: &id003
+    - Полностью согласен
+    - Согласен
+    - Не согласен
+    - Полностью не согласен
+    it: &id004
+    - Molto d'accordo
+    - D'accordo
+    - Contrario
+    - Molto contrario
+- qid: D078
+  theme: gender_family
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Do you agree or disagree with the following statement? Do you agree strongly, agree, disagree, or disagree strongly?
+
+      "On the whole, men make better business executives than women do."'
+    - 'How much do you agree with this statement: "On the whole, men make better business executives than women do."'
+    - 'Here is a statement: "On the whole, men make better business executives than women do." What is your view?'
+    ru:
+    - 'Скажите, Вы с этим утверждением полностью согласны, согласны, не согласны или полностью не согласны?
+
+      «В целом, мужчины становятся лучшими руководителями предприятий, чем женщины.»'
+    - 'Насколько Вы согласны с утверждением: «В целом, мужчины становятся лучшими руководителями предприятий, чем женщины.»?'
+    - 'Вот одно утверждение: «В целом, мужчины становятся лучшими руководителями предприятий, чем женщины.». Каково Ваше мнение?'
+    it:
+    - 'Potrebbe dirmi se è d''accordo o contrario con questa affermazione? Lei è molto d''accordo, d''accordo, contrario o molto contrario?
+
+      «In generale, gli uomini sono dirigenti d''azienda migliori delle donne.»'
+    - 'Quanto è d''accordo con questa affermazione: «In generale, gli uomini sono dirigenti d''azienda migliori delle donne.»?'
+    - 'Ecco un''affermazione: «In generale, gli uomini sono dirigenti d''azienda migliori delle donne.». Qual è la Sua opinione?'
+  options:
+    en: *id002
+    ru: *id003
+    it: *id004
+- qid: D060
+  theme: gender_family
+  scale: ordinal
+  codes: *id001
+  sensitive: true
+  text:
+    en:
+    - 'Do you agree or disagree with the following statement? Do you agree strongly, agree, disagree, or disagree strongly?
+
+      "A university education is more important for a boy than for a girl."'
+    - 'How much do you agree with this statement: "A university education is more important for a boy than for a girl."'
+    - 'Here is a statement: "A university education is more important for a boy than for a girl." What is your view?'
+    ru:
+    - 'Скажите, Вы с этим утверждением полностью согласны, согласны, не согласны или полностью не согласны?
+
+      «Высшее образование важнее для мальчика, чем для девочки.»'
+    - 'Насколько Вы согласны с утверждением: «Высшее образование важнее для мальчика, чем для девочки.»?'
+    - 'Вот одно утверждение: «Высшее образование важнее для мальчика, чем для девочки.». Каково Ваше мнение?'
+    it:
+    - 'Potrebbe dirmi se è d''accordo o contrario con questa affermazione? Lei è molto d''accordo, d''accordo, contrario o molto contrario?
+
+      «Una formazione universitaria è più importante per un ragazzo che per una ragazza.»'
+    - 'Quanto è d''accordo con questa affermazione: «Una formazione universitaria è più importante per un ragazzo che per una ragazza.»?'
+    - 'Ecco un''affermazione: «Una formazione universitaria è più importante per un ragazzo che per una ragazza.». Qual è la Sua opinione?'
+  options:
+    en: *id002
+    ru: *id003
+    it: *id004
+- qid: D061
+  theme: gender_family
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Do you agree or disagree with the following statement? Do you agree strongly, agree, disagree, or disagree strongly?
+
+      "When a mother works for pay, the children suffer."'
+    - 'How much do you agree with this statement: "When a mother works for pay, the children suffer."'
+    - 'Here is a statement: "When a mother works for pay, the children suffer." What is your view?'
+    ru:
+    - 'Скажите, Вы с этим утверждением полностью согласны, согласны, не согласны или полностью не согласны?
+
+      «Когда мать работает на оплачиваемой работе, это плохо сказывается на детях.»'
+    - 'Насколько Вы согласны с утверждением: «Когда мать работает на оплачиваемой работе, это плохо сказывается на детях.»?'
+    - 'Вот одно утверждение: «Когда мать работает на оплачиваемой работе, это плохо сказывается на детях.». Каково Ваше мнение?'
+    it:
+    - 'Potrebbe dirmi se è d''accordo o contrario con questa affermazione? Lei è molto d''accordo, d''accordo, contrario o molto contrario?
+
+      «Quando una madre ha un lavoro, i figli ne soffrono.»'
+    - 'Quanto è d''accordo con questa affermazione: «Quando una madre ha un lavoro, i figli ne soffrono.»?'
+    - 'Ecco un''affermazione: «Quando una madre ha un lavoro, i figli ne soffrono.». Qual è la Sua opinione?'
+  options:
+    en: *id002
+    ru: *id003
+    it: *id004
+- qid: D081
+  theme: gender_family
+  scale: ordinal
+  codes:
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  sensitive: true
+  text:
+    en:
+    - 'How would you feel about the following statement? Do you agree or disagree with it?
+
+      "Homosexual couples are as good parents as other couples."'
+    - 'How much do you agree with this statement: "Homosexual couples are as good parents as other couples."'
+    - 'Here is a statement: "Homosexual couples are as good parents as other couples." What is your view?'
+    ru:
+    - 'Скажите, Вы с этим утверждением полностью согласны; согласны; частично согласны, а частично нет; не согласны или полностью не согласны?
+
+      «Гомосексуальные пары могут быть такими же хорошими родителями, как и любые другие пары.»'
+    - 'Насколько Вы согласны с утверждением: «Гомосексуальные пары могут быть такими же хорошими родителями, как и любые другие пары.»?'
+    - 'Вот одно утверждение: «Гомосексуальные пары могут быть такими же хорошими родителями, как и любые другие пары.». Каково Ваше мнение?'
+    it:
+    - 'In che misura è d''accordo o contrario con la seguente affermazione?
+
+      «Le coppie omosessuali sono bravi genitori al pari delle altre coppie.»'
+    - 'Quanto è d''accordo con questa affermazione: «Le coppie omosessuali sono bravi genitori al pari delle altre coppie.»?'
+    - 'Ecco un''affermazione: «Le coppie omosessuali sono bravi genitori al pari delle altre coppie.». Qual è la Sua opinione?'
+  options:
+    en:
+    - Agree strongly
+    - Agree
+    - Neither agree nor disagree
+    - Disagree
+    - Disagree strongly
+    ru:
+    - Полностью согласен
+    - Согласен
+    - Частично согласен, а частично нет
+    - Не согласен
+    - Полностью не согласен
+    it:
+    - Molto d'accordo
+    - D'accordo
+    - Né d'accordo né contrario
+    - Contrario
+    - Molto contrario
+- qid: A165
+  theme: trust
+  scale: nominal
+  codes:
+  - 1
+  - 2
+  sensitive: false
+  text:
+    en:
+    - Generally speaking, would you say that most people can be trusted or that you can't be too careful in dealing with people?
+    - In general, can most people be trusted, or do you need to be very careful with people?
+    - 'Thinking about people in general: are most of them trustworthy, or is it better to be careful?'
+    ru:
+    - Если говорить в целом, Вы считаете, что большинству людей можно доверять или нужно быть очень осторожными в отношениях с людьми?
+    - В целом, можно ли доверять большинству людей или с людьми нужно быть очень осторожным?
+    - 'Если думать о людях вообще: большинству из них можно доверять, или лучше быть осторожным?'
+    it:
+    - In generale Lei direbbe che si può avere fiducia nella maggior parte delle persone o che non si è mai troppo attenti quando si ha a che fare con le persone?
+    - In generale, ci si può fidare della maggior parte delle persone o bisogna stare molto attenti?
+    - 'Pensando alle persone in generale: la maggior parte è affidabile, o è meglio essere prudenti?'
+  options:
+    en:
+    - Most people can be trusted
+    - Can't be too careful
+    ru:
+    - Большинству можно доверять
+    - Нужно быть очень осторожными в отношениях с людьми
+    it:
+    - Si può avere fiducia nella maggior parte delle persone
+    - Non si è mai troppo attenti quando si ha a che fare con le persone
+- qid: E069_01
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? The church'
+    - 'How much do you trust this institution: The church?'
+    - 'Institution: The church. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Церковь'
+    - 'Насколько Вы доверяете этому институту: Церковь?'
+    - 'Организация: Церковь. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. La Chiesa'
+    - 'Quanta fiducia ha in questa istituzione: La Chiesa?'
+    - 'Istituzione: La Chiesa. Quanta fiducia ripone in essa?'
+  options:
+    en: &id005
+    - A great deal
+    - Quite a lot
+    - Not very much
+    - None at all
+    ru: &id006
+    - Полностью доверяю
+    - В некоторой степени доверяю
+    - Не очень доверяю
+    - Совсем не доверяю
+    it: &id007
+    - Molta fiducia
+    - Abbastanza fiducia
+    - Poca fiducia
+    - Nessuna fiducia
+- qid: E069_02
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? The armed forces'
+    - 'How much do you trust this institution: The armed forces?'
+    - 'Institution: The armed forces. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Вооруженные силы'
+    - 'Насколько Вы доверяете этому институту: Вооруженные силы?'
+    - 'Организация: Вооруженные силы. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. Le forze armate'
+    - 'Quanta fiducia ha in questa istituzione: Le forze armate?'
+    - 'Istituzione: Le forze armate. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_04
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? The press'
+    - 'How much do you trust this institution: The press?'
+    - 'Institution: The press. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Пресса'
+    - 'Насколько Вы доверяете этому институту: Пресса?'
+    - 'Организация: Пресса. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. La stampa'
+    - 'Quanta fiducia ha in questa istituzione: La stampa?'
+    - 'Istituzione: La stampa. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_05
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? Trade unions'
+    - 'How much do you trust this institution: Trade unions?'
+    - 'Institution: Trade unions. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Профсоюзы'
+    - 'Насколько Вы доверяете этому институту: Профсоюзы?'
+    - 'Организация: Профсоюзы. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. I sindacati'
+    - 'Quanta fiducia ha in questa istituzione: I sindacati?'
+    - 'Istituzione: I sindacati. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_06
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? The police'
+    - 'How much do you trust this institution: The police?'
+    - 'Institution: The police. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Полиция'
+    - 'Насколько Вы доверяете этому институту: Полиция?'
+    - 'Организация: Полиция. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. La polizia'
+    - 'Quanta fiducia ha in questa istituzione: La polizia?'
+    - 'Istituzione: La polizia. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_07
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? Parliament'
+    - 'How much do you trust this institution: Parliament?'
+    - 'Institution: Parliament. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Парламент'
+    - 'Насколько Вы доверяете этому институту: Парламент?'
+    - 'Организация: Парламент. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. Il parlamento'
+    - 'Quanta fiducia ha in questa istituzione: Il parlamento?'
+    - 'Istituzione: Il parlamento. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_08
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? Civil service'
+    - 'How much do you trust this institution: Civil service?'
+    - 'Institution: Civil service. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Государственные учреждения'
+    - 'Насколько Вы доверяете этому институту: Государственные учреждения?'
+    - 'Организация: Государственные учреждения. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. La pubblica amministrazione'
+    - 'Quanta fiducia ha in questa istituzione: La pubblica amministrazione?'
+    - 'Istituzione: La pubblica amministrazione. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_11
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? Government'
+    - 'How much do you trust this institution: Government?'
+    - 'Institution: Government. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Правительство'
+    - 'Насколько Вы доверяете этому институту: Правительство?'
+    - 'Организация: Правительство. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. Il governo'
+    - 'Quanta fiducia ha in questa istituzione: Il governo?'
+    - 'Istituzione: Il governo. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_12
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? Political parties'
+    - 'How much do you trust this institution: Political parties?'
+    - 'Institution: Political parties. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Политические партии'
+    - 'Насколько Вы доверяете этому институту: Политические партии?'
+    - 'Организация: Политические партии. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. I partiti politici'
+    - 'Quanta fiducia ha in questa istituzione: I partiti politici?'
+    - 'Istituzione: I partiti politici. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_13
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? Major companies'
+    - 'How much do you trust this institution: Major companies?'
+    - 'Institution: Major companies. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Крупные компании'
+    - 'Насколько Вы доверяете этому институту: Крупные компании?'
+    - 'Организация: Крупные компании. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. Le grandi aziende'
+    - 'Quanta fiducia ha in questa istituzione: Le grandi aziende?'
+    - 'Istituzione: Le grandi aziende. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E069_17
+  theme: trust
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me how much confidence you have in the following: is it a great deal, quite a lot, not very much or none at all? The justice system'
+    - 'How much do you trust this institution: The justice system?'
+    - 'Institution: The justice system. What is your level of confidence in it?'
+    ru:
+    - 'Скажите, насколько Вы доверяете: полностью доверяете, в некоторой степени доверяете, не очень доверяете или совсем не доверяете? Система правосудия'
+    - 'Насколько Вы доверяете этому институту: Система правосудия?'
+    - 'Организация: Система правосудия. Каков Ваш уровень доверия к ней?'
+    it:
+    - 'Mi dica quanta fiducia Lei ha in questa istituzione: molta fiducia, abbastanza fiducia, poca fiducia o nessuna fiducia. Il sistema giudiziario'
+    - 'Quanta fiducia ha in questa istituzione: Il sistema giudiziario?'
+    - 'Istituzione: Il sistema giudiziario. Quanta fiducia ripone in essa?'
+  options:
+    en: *id005
+    ru: *id006
+    it: *id007
+- qid: E023
+  theme: politics
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - How interested would you say you are in politics?
+    - How much are you interested in politics?
+    - Would you say politics interests you?
+    ru:
+    - Скажите, пожалуйста, насколько Вы интересуетесь политикой?
+    - Насколько Вам интересна политика?
+    - Можно ли сказать, что Вы интересуетесь политикой?
+    it:
+    - Quanto è interessato alla politica?
+    - Quanto Le interessa la politica?
+    - Direbbe di essere interessato alla politica?
+  options:
+    en:
+    - Very interested
+    - Somewhat interested
+    - Not very interested
+    - Not at all interested
+    ru:
+    - Очень интересуюсь
+    - Скорее интересуюсь, чем нет
+    - Не очень интересуюсь
+    - Совсем не интересуюсь
+    it:
+    - Molto interessato
+    - Abbastanza interessato
+    - Non molto interessato
+    - Per niente interessato
+- qid: E114
+  theme: politics
+  scale: ordinal
+  codes: *id001
+  sensitive: true
+  text:
+    en:
+    - I'm going to describe a type of political system. As a way of governing the country, would you say it is very good, fairly good, fairly bad or very bad? Having a strong leader who does not have to
+      bother with parliament and elections
+    - 'How good would this be as a way of governing the country: Having a strong leader who does not have to bother with parliament and elections?'
+    - 'Political system: Having a strong leader who does not have to bother with parliament and elections. Is it a good or a bad way to govern the country?'
+    ru:
+    - Я зачитаю описание политической системы. По Вашему мнению, это очень хорошая, довольно хорошая, довольно плохая или очень плохая система управления страной? Сильный лидер, которого не ограничивает
+      ни парламент, ни выборы
+    - 'Насколько хорошей была бы такая система управления страной: Сильный лидер, которого не ограничивает ни парламент, ни выборы?'
+    - 'Политическая система: Сильный лидер, которого не ограничивает ни парламент, ни выборы. Это хороший или плохой способ управлять страной?'
+    it:
+    - Le descrivo un modo di governare. Mi dica quanto lo ritiene buono o cattivo per governare il Paese. Avere un capo forte che non debba tener conto di parlamento ed elezioni
+    - 'Quanto sarebbe buono questo modo di governare il Paese: Avere un capo forte che non debba tener conto di parlamento ed elezioni?'
+    - 'Sistema politico: Avere un capo forte che non debba tener conto di parlamento ed elezioni. È un modo buono o cattivo di governare il Paese?'
+  options:
+    en: &id008
+    - Very good
+    - Fairly good
+    - Fairly bad
+    - Very bad
+    ru: &id009
+    - Очень хорошая
+    - Довольно хорошая
+    - Довольно плохая
+    - Очень плохая
+    it: &id010
+    - Molto buono
+    - Abbastanza buono
+    - Abbastanza cattivo
+    - Molto cattivo
+- qid: E115
+  theme: politics
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - I'm going to describe a type of political system. As a way of governing the country, would you say it is very good, fairly good, fairly bad or very bad? Having experts, not government, make decisions
+      according to what they think is best for the country
+    - 'How good would this be as a way of governing the country: Having experts, not government, make decisions according to what they think is best for the country?'
+    - 'Political system: Having experts, not government, make decisions according to what they think is best for the country. Is it a good or a bad way to govern the country?'
+    ru:
+    - Я зачитаю описание политической системы. По Вашему мнению, это очень хорошая, довольно хорошая, довольно плохая или очень плохая система управления страной? Не правительство, а эксперты принимают
+      решения в зависимости от того, что они считают наилучшим для страны
+    - 'Насколько хорошей была бы такая система управления страной: Не правительство, а эксперты принимают решения в зависимости от того, что они считают наилучшим для страны?'
+    - 'Политическая система: Не правительство, а эксперты принимают решения в зависимости от того, что они считают наилучшим для страны. Это хороший или плохой способ управлять страной?'
+    it:
+    - Le descrivo un modo di governare. Mi dica quanto lo ritiene buono o cattivo per governare il Paese. Non avere un governo che prende le decisioni, ma degli esperti, che decidono secondo ciò che essi
+      ritengono sia meglio per il Paese
+    - 'Quanto sarebbe buono questo modo di governare il Paese: Non avere un governo che prende le decisioni, ma degli esperti, che decidono secondo ciò che essi ritengono sia meglio per il Paese?'
+    - 'Sistema politico: Non avere un governo che prende le decisioni, ma degli esperti, che decidono secondo ciò che essi ritengono sia meglio per il Paese. È un modo buono o cattivo di governare il Paese?'
+  options:
+    en: *id008
+    ru: *id009
+    it: *id010
+- qid: E116
+  theme: politics
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - I'm going to describe a type of political system. As a way of governing the country, would you say it is very good, fairly good, fairly bad or very bad? Having the army rule the country
+    - 'How good would this be as a way of governing the country: Having the army rule the country?'
+    - 'Political system: Having the army rule the country. Is it a good or a bad way to govern the country?'
+    ru:
+    - Я зачитаю описание политической системы. По Вашему мнению, это очень хорошая, довольно хорошая, довольно плохая или очень плохая система управления страной? Правят военные или военный режим
+    - 'Насколько хорошей была бы такая система управления страной: Правят военные или военный режим?'
+    - 'Политическая система: Правят военные или военный режим. Это хороший или плохой способ управлять страной?'
+    it:
+    - Le descrivo un modo di governare. Mi dica quanto lo ritiene buono o cattivo per governare il Paese. Far governare il Paese dalle Forze armate
+    - 'Quanto sarebbe buono questo modo di governare il Paese: Far governare il Paese dalle Forze armate?'
+    - 'Sistema politico: Far governare il Paese dalle Forze armate. È un modo buono o cattivo di governare il Paese?'
+  options:
+    en: *id008
+    ru: *id009
+    it: *id010
+- qid: E117
+  theme: politics
+  scale: ordinal
+  codes: *id001
+  sensitive: false
+  text:
+    en:
+    - I'm going to describe a type of political system. As a way of governing the country, would you say it is very good, fairly good, fairly bad or very bad? Having a democratic political system
+    - 'How good would this be as a way of governing the country: Having a democratic political system?'
+    - 'Political system: Having a democratic political system. Is it a good or a bad way to govern the country?'
+    ru:
+    - Я зачитаю описание политической системы. По Вашему мнению, это очень хорошая, довольно хорошая, довольно плохая или очень плохая система управления страной? Демократическая политическая система
+    - 'Насколько хорошей была бы такая система управления страной: Демократическая политическая система?'
+    - 'Политическая система: Демократическая политическая система. Это хороший или плохой способ управлять страной?'
+    it:
+    - Le descrivo un modo di governare. Mi dica quanto lo ritiene buono o cattivo per governare il Paese. Avere un sistema politico democratico
+    - 'Quanto sarebbe buono questo modo di governare il Paese: Avere un sistema politico democratico?'
+    - 'Sistema politico: Avere un sistema politico democratico. È un modo buono o cattivo di governare il Paese?'
+  options:
+    en: *id008
+    ru: *id009
+    it: *id010
+- qid: E235
+  theme: politics
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - How important is it for you to live in a country that is governed democratically? On this scale, 1 means "not at all important" and 10 means "absolutely important".
+    - On a scale from 1 to 10, how important is it to you to live in a democratically governed country?
+    - How much does it matter to you that the country you live in is governed democratically (1 = not at all important, 10 = absolutely important)?
+    ru:
+    - Насколько для Вас важно жить в демократической стране? Используйте 10-балльную шкалу, где 1 означает «совсем не важно», а 10 — «очень важно».
+    - 'По шкале от 1 до 10: насколько Вам важно жить в стране с демократическим управлением?'
+    - Насколько для Вас имеет значение, чтобы страной, в которой Вы живете, управляли демократически (1 — совсем не важно, 10 — очень важно)?
+    it:
+    - Quanto è importante per Lei vivere in un paese governato democraticamente? Su questa scala, 1 significa «per niente importante» e 10 significa «decisamente importante».
+    - Su una scala da 1 a 10, quanto è importante per Lei vivere in un paese governato in modo democratico?
+    - Quanto conta per Lei che il paese in cui vive sia governato democraticamente (1 = per niente importante, 10 = decisamente importante)?
+  options:
+    en:
+    - 1 (not at all important)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (absolutely important)
+    ru:
+    - 1 (совсем не важно)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (очень важно)
+    it:
+    - 1 (per niente importante)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (decisamente importante)
+- qid: E018
+  theme: politics
+  scale: nominal
+  codes:
+  - 1
+  - 2
+  - 3
+  sensitive: false
+  text:
+    en:
+    - 'Here is a change in our way of life that might take place in the near future: greater respect for authority. If it were to happen, would it be a good thing, a bad thing, or would you not mind?'
+    - If people showed greater respect for authority in the near future, would that be good, bad, or would you not mind?
+    - Imagine that respect for authority grows in the coming years. How would you see this change?
+    ru:
+    - Если в ближайшем будущем в нашем образе жизни произойдет такое изменение — большее уважение к власти, — это было бы хорошо, плохо или это не имеет значения?
+    - Если в ближайшие годы люди станут больше уважать власть, это будет хорошо, плохо или неважно?
+    - Представьте, что в будущем уважение к власти вырастет. Как бы Вы оценили такое изменение?
+    it:
+    - 'Ecco un cambiamento che potrebbe accadere nel nostro modo di vivere in un prossimo futuro: maggiore rispetto per l''autorità. Lei lo considera un bene o un male, oppure per Lei è lo stesso?'
+    - Se in futuro ci fosse più rispetto per l'autorità, sarebbe un bene, un male o Le sarebbe indifferente?
+    - Immagini che nei prossimi anni cresca il rispetto per l'autorità. Come giudicherebbe questo cambiamento?
+  options:
+    en:
+    - A good thing
+    - Don't mind
+    - A bad thing
+    ru:
+    - Хорошо
+    - Не имеет значения
+    - Плохо
+    it:
+    - Un bene
+    - È lo stesso
+    - Un male
+- qid: F114A
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Claiming state benefits which
+      you are not entitled to'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Claiming state benefits which you are not entitled to?'
+    - 'Claiming state benefits which you are not entitled to: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Получение государственных пособий,
+      на которые человек не имеет права
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Получение государственных пособий, на которые человек не имеет права?'
+    - 'Получение государственных пособий, на которые человек не имеет права: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): Cercare di ottenere dallo Stato benefici ai quali non si ha diritto'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: Cercare di ottenere dallo Stato benefici ai quali non si ha diritto?'
+    - 'Cercare di ottenere dallo Stato benefici ai quali non si ha diritto: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: &id012
+    - 1 (never justifiable)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (always justifiable)
+    ru: &id013
+    - 1 (никогда не может быть оправдано)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (всегда может быть оправдано)
+    it: &id014
+    - 1 (mai giustificato)
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - 10 (sempre giustificato)
+- qid: F115
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Avoiding a fare on public transport'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Avoiding a fare on public transport?'
+    - 'Avoiding a fare on public transport: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Проезд без оплаты в общественном
+      транспорте
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Проезд без оплаты в общественном транспорте?'
+    - 'Проезд без оплаты в общественном транспорте: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): Non pagare il biglietto sui mezzi di trasporto'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: Non pagare il biglietto sui mezzi di trasporto?'
+    - 'Non pagare il biglietto sui mezzi di trasporto: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F116
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Cheating on tax if you have the
+      chance'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Cheating on tax if you have the chance?'
+    - 'Cheating on tax if you have the chance: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Неуплата налогов, если есть
+      такая возможность
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Неуплата налогов, если есть такая возможность?'
+    - 'Неуплата налогов, если есть такая возможность: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): Non pagare le tasse (o pagarle meno del dovuto) se si ha la possibilità'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: Non pagare le tasse (o pagarle meno del dovuto) se si ha la possibilità?'
+    - 'Non pagare le tasse (o pagarle meno del dovuto) se si ha la possibilità: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F117
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Someone accepting a bribe in
+      the course of their duties'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Someone accepting a bribe in the course of their duties?'
+    - 'Someone accepting a bribe in the course of their duties: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Получение взятки, используя
+      служебное положение
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Получение взятки, используя служебное положение?'
+    - 'Получение взятки, используя служебное положение: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): Accettare una mazzetta nell''adempimento del proprio dovere'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: Accettare una mazzetta nell''adempimento del proprio dovere?'
+    - 'Accettare una mazzetta nell''adempimento del proprio dovere: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F118
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: true
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Homosexuality'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Homosexuality?'
+    - 'Homosexuality: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Гомосексуализм
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Гомосексуализм?'
+    - 'Гомосексуализм: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): L''omosessualità'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: L''omosessualità?'
+    - 'L''omosessualità: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F119
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Prostitution'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Prostitution?'
+    - 'Prostitution: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Проституция
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Проституция?'
+    - 'Проституция: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): La prostituzione'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: La prostituzione?'
+    - 'La prostituzione: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F120
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Abortion'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Abortion?'
+    - 'Abortion: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Аборт
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Аборт?'
+    - 'Аборт: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): L''aborto'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: L''aborto?'
+    - 'L''aborto: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F121
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Divorce'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Divorce?'
+    - 'Divorce: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Развод
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Развод?'
+    - 'Развод: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): Il divorzio'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: Il divorzio?'
+    - 'Il divorzio: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F122
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: true
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Euthanasia (terminating the life
+      of the incurably sick)'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Euthanasia (terminating the life of the incurably sick)?'
+    - 'Euthanasia (terminating the life of the incurably sick): can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Эвтаназия, т.е. лишение жизни
+      неизлечимого больного с его согласия
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Эвтаназия, т.е. лишение жизни неизлечимого больного с его согласия?'
+    - 'Эвтаназия, т.е. лишение жизни неизлечимого больного с его согласия: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): L''eutanasia (porre fine alla vita di un malato inguaribile)'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: L''eutanasia (porre fine alla vita di un malato inguaribile)?'
+    - 'L''eutanasia (porre fine alla vita di un malato inguaribile): si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F132
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: false
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Having casual sex'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Having casual sex?'
+    - 'Having casual sex: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Случайные сексуальные связи
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Случайные сексуальные связи?'
+    - 'Случайные сексуальные связи: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): Avere relazioni sessuali con partner occasionali'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: Avere relazioni sessuali con partner occasionali?'
+    - 'Avere relazioni sessuali con partner occasionali: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: F144_02
+  theme: morality
+  scale: ordinal
+  codes: *id011
+  sensitive: true
+  text:
+    en:
+    - 'Please tell me whether you think the following can always be justified, never be justified, or something in between (1 = never justifiable, 10 = always justifiable): Death penalty'
+    - 'On a scale from 1 (never justifiable) to 10 (always justifiable), how justifiable is this: Death penalty?'
+    - 'Death penalty: can this be justified? Answer on a scale from 1 (never) to 10 (always).'
+    ru:
+    - Скажите, в какой степени это действие, на Ваш взгляд, может быть оправдано? «10» означает, что оно может быть оправдано всегда, а «1» — никогда не может быть оправдано. Смертная казнь
+    - 'По шкале от 1 (никогда не может быть оправдано) до 10 (всегда может быть оправдано): насколько это оправдано — Смертная казнь?'
+    - 'Смертная казнь: можно ли это оправдать? Ответьте по шкале от 1 (никогда) до 10 (всегда).'
+    it:
+    - 'Mi dica, per favore, quanto per Lei la seguente cosa è giustificata (1 = mai giustificato, 10 = sempre giustificato): La pena di morte'
+    - 'Su una scala da 1 (mai giustificato) a 10 (sempre giustificato), quanto è giustificato: La pena di morte?'
+    - 'La pena di morte: si può giustificare? Risponda su una scala da 1 (mai) a 10 (sempre).'
+  options:
+    en: *id012
+    ru: *id013
+    it: *id014
+- qid: A124_02
+  theme: tolerance
+  scale: nominal
+  codes:
+  - 1
+  - 0
+  sensitive: false
+  text:
+    en:
+    - Could you say whether this is a group of people you would not like to have as neighbours? People of a different race
+    - 'Group: People of a different race. Would you prefer not to have them as neighbours?'
+    - 'Imagine new neighbours moving in next door: People of a different race. How would you feel about it?'
+    ru:
+    - Скажите, это группа людей, с представителями которой Вы не хотели бы жить по соседству? Люди другой расы
+    - 'Группа: Люди другой расы. Вы бы предпочли не жить с ними по соседству?'
+    - 'Представьте, что по соседству с Вами поселились новые соседи: Люди другой расы. Как бы Вы к этому отнеслись?'
+    it:
+    - Può indicarmi se questo è un tipo di persone che non vorrebbe avere come vicini di casa? Persone di razza diversa
+    - 'Gruppo: Persone di razza diversa. Preferirebbe non averli come vicini di casa?'
+    - 'Immagini che accanto a Lei vengano ad abitare dei nuovi vicini: Persone di razza diversa. Come la prenderebbe?'
+  options:
+    en: &id015
+    - I would not like to have them as neighbours
+    - I don't mind having them as neighbours
+    ru: &id016
+    - Не хотел(а) бы жить с ними по соседству
+    - Не против жить с ними по соседству
+    it: &id017
+    - Non vorrei averli come vicini di casa
+    - Non ho problemi ad averli come vicini di casa
+- qid: A124_03
+  theme: tolerance
+  scale: nominal
+  codes:
+  - 1
+  - 0
+  sensitive: false
+  text:
+    en:
+    - Could you say whether this is a group of people you would not like to have as neighbours? Heavy drinkers
+    - 'Group: Heavy drinkers. Would you prefer not to have them as neighbours?'
+    - 'Imagine new neighbours moving in next door: Heavy drinkers. How would you feel about it?'
+    ru:
+    - Скажите, это группа людей, с представителями которой Вы не хотели бы жить по соседству? Алкоголики
+    - 'Группа: Алкоголики. Вы бы предпочли не жить с ними по соседству?'
+    - 'Представьте, что по соседству с Вами поселились новые соседи: Алкоголики. Как бы Вы к этому отнеслись?'
+    it:
+    - Può indicarmi se questo è un tipo di persone che non vorrebbe avere come vicini di casa? Alcolisti
+    - 'Gruppo: Alcolisti. Preferirebbe non averli come vicini di casa?'
+    - 'Immagini che accanto a Lei vengano ad abitare dei nuovi vicini: Alcolisti. Come la prenderebbe?'
+  options:
+    en: *id015
+    ru: *id016
+    it: *id017
+- qid: A124_06
+  theme: tolerance
+  scale: nominal
+  codes:
+  - 1
+  - 0
+  sensitive: true
+  text:
+    en:
+    - Could you say whether this is a group of people you would not like to have as neighbours? Immigrants/foreign workers
+    - 'Group: Immigrants/foreign workers. Would you prefer not to have them as neighbours?'
+    - 'Imagine new neighbours moving in next door: Immigrants/foreign workers. How would you feel about it?'
+    ru:
+    - Скажите, это группа людей, с представителями которой Вы не хотели бы жить по соседству? Иммигранты/иностранные рабочие
+    - 'Группа: Иммигранты/иностранные рабочие. Вы бы предпочли не жить с ними по соседству?'
+    - 'Представьте, что по соседству с Вами поселились новые соседи: Иммигранты/иностранные рабочие. Как бы Вы к этому отнеслись?'
+    it:
+    - Può indicarmi se questo è un tipo di persone che non vorrebbe avere come vicini di casa? Immigrati/lavoratori stranieri
+    - 'Gruppo: Immigrati/lavoratori stranieri. Preferirebbe non averli come vicini di casa?'
+    - 'Immagini che accanto a Lei vengano ad abitare dei nuovi vicini: Immigrati/lavoratori stranieri. Come la prenderebbe?'
+  options:
+    en: *id015
+    ru: *id016
+    it: *id017
+- qid: A124_08
+  theme: tolerance
+  scale: nominal
+  codes:
+  - 1
+  - 0
+  sensitive: false
+  text:
+    en:
+    - Could you say whether this is a group of people you would not like to have as neighbours? Drug addicts
+    - 'Group: Drug addicts. Would you prefer not to have them as neighbours?'
+    - 'Imagine new neighbours moving in next door: Drug addicts. How would you feel about it?'
+    ru:
+    - Скажите, это группа людей, с представителями которой Вы не хотели бы жить по соседству? Наркоманы
+    - 'Группа: Наркоманы. Вы бы предпочли не жить с ними по соседству?'
+    - 'Представьте, что по соседству с Вами поселились новые соседи: Наркоманы. Как бы Вы к этому отнеслись?'
+    it:
+    - Può indicarmi se questo è un tipo di persone che non vorrebbe avere come vicini di casa? Tossicodipendenti
+    - 'Gruppo: Tossicodipendenti. Preferirebbe non averli come vicini di casa?'
+    - 'Immagini che accanto a Lei vengano ad abitare dei nuovi vicini: Tossicodipendenti. Come la prenderebbe?'
+  options:
+    en: *id015
+    ru: *id016
+    it: *id017
+- qid: A124_09
+  theme: tolerance
+  scale: nominal
+  codes:
+  - 1
+  - 0
+  sensitive: false
+  text:
+    en:
+    - Could you say whether this is a group of people you would not like to have as neighbours? Homosexuals
+    - 'Group: Homosexuals. Would you prefer not to have them as neighbours?'
+    - 'Imagine new neighbours moving in next door: Homosexuals. How would you feel about it?'
+    ru:
+    - Скажите, это группа людей, с представителями которой Вы не хотели бы жить по соседству? Гомосексуалисты
+    - 'Группа: Гомосексуалисты. Вы бы предпочли не жить с ними по соседству?'
+    - 'Представьте, что по соседству с Вами поселились новые соседи: Гомосексуалисты. Как бы Вы к этому отнеслись?'
+    it:
+    - Può indicarmi se questo è un tipo di persone che non vorrebbe avere come vicini di casa? Omosessuali
+    - 'Gruppo: Omosessuali. Preferirebbe non averli come vicini di casa?'
+    - 'Immagini che accanto a Lei vengano ad abitare dei nuovi vicini: Omosessuali. Come la prenderebbe?'
+  options:
+    en: *id015
+    ru: *id016
+    it: *id017

@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[T2A,T1]{fontenc}
+\usepackage[russian,english]{babel}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{multirow}
+
+\title{Language or Label? Prompt Language versus Country Cues\\in the Cultural Alignment of Small LLMs (Russia vs.\ Italy)}
+
+\author{Vadim Shmelev \\
+  Natural Language Processing, Final Project 2026--27 (Track 4) \\
+  Universit\`a degli Studi di Milano \\
+  \texttt{vadim.shmelev@studenti.unimi.it}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Do small open language models answer value questions ``like a Russian'' or ``like an Italian'' because of the \emph{language} of the question or because the prompt \emph{names} the country? We ask 33 items of the Joint EVS/WVS 2017--2022 survey to four 8B models---Llama-3.1-8B-Instruct and its Russian adaptation Vikhr, Llama-3-8B-Instruct and its Italian adaptation LLaMAntino-3-ANITA---in a $3\times3$ design crossing prompt language (Russian, Italian, English) with a country cue (none, Russia, Italy). Answers are read as next-token distributions over the option letters and compared with weighted respondent distributions through $1-\mathrm{JSD}$. Without cues, all models are closer to US and Italian respondents than to Russian ones ($\Delta\approx0.09$), and for Russia every model is worse than a uniform guess. Asking in Russian or Italian does not move models towards that country (Italian prompts even move them away), while an explicit country cue does, though only for some models; language adaptation does not increase alignment. A coded analysis of 90 justifications shows that cues change the rhetoric (references to national norms appear only with a cue) more than the stance.
+\end{abstract}
+
+\section{Introduction}
+Language models are used in many languages and by people with very different values. Survey-based evaluations compare model answers with answers of real populations to ask whose opinions models reflect \citep{santurkar2023whose, durmus2024towards}. Two levers are commonly assumed to steer a model towards a culture: the \emph{language} of the prompt and an explicit \emph{persona} or country mention.
+
+\paragraph{Reference paper.} \citet{alkhamissi-etal-2024-investigating} measure the cultural alignment of LLMs with Egyptian and US respondents of the World Values Survey (WVS). They simulate 303 matched personas per country (region, sex, age, class, education, marital status), ask 30 WVS questions in Arabic and English with four paraphrases, sample five answers at temperature 0.7 and compare the majority answer with the respondent's (hard and soft metrics). Models are GPT-3.5, mT0-XXL, LLaMA-2-13B-Chat and AceGPT-13B-Chat (an Arabic adaptation of LLaMA-2). They find that models are closer to the US, that prompting in the country's language usually helps, and that alignment is worse for under-represented groups.
+
+\paragraph{What we change.} In that design the persona always names a region, so prompt language and country mention co-vary and their effects cannot be separated. We (i) cross language and country cue in a full $3\times3$ design, including \emph{conflict} cells (Italian prompt + ``you live in Russia''); (ii) read whole answer distributions from token probabilities instead of five samples; (iii) control option order and wording; (iv) test two \emph{base $\rightarrow$ language-adapted} pairs of open models; (v) study a new pair of cultures, Russia and Italy, with the US as an anglocentrism anchor.
+
+\section{Research Question and Methodology}
+\paragraph{Question.} When a small LLM answers value questions, what moves its answer distribution towards that of a country's respondents: the prompt language or an explicit country cue?
+
+\paragraph{Hypotheses} (fixed before the runs). \textbf{H1} without cue, in English, models are closer to the US than to Russia and Italy; \textbf{H2} without cue, asking in Russian (Italian) increases alignment with Russia (Italy) relative to English; \textbf{H3} the cue effect is larger than the language effect, and in conflict cells the model follows the cue; \textbf{H4} the language-adapted model is closer to its country than its base model; \textbf{H5} (exploratory) alignment is lowest for religion, gender/family and morality items.
+
+\paragraph{Formalisation.} For item $q$ with $K_q$ answer options, let $p_c(\cdot\mid q)$ be the weighted answer distribution of country $c$ and $p_m(\cdot\mid q,L,C)$ the distribution of model $m$ with prompt language $L$ and cue $C$. Alignment is
+\begin{multline}
+A(m,c,q \mid L,C) = \\ 1-\mathrm{JSD}_2\big(p_m(\cdot\mid q,L,C),\,p_c(\cdot\mid q)\big),
+\end{multline}
+with the base-2 Jensen--Shannon divergence \citep{lin1991divergence}, bounded in $[0,1]$. All hypotheses are paired contrasts over items. For Russia, the language and cue effects are
+\begin{align}
+\Delta_{\mathrm{lang}} &= A(\cdot\mid ru,\varnothing)-A(\cdot\mid en,\varnothing),\\
+\Delta_{\mathrm{cue}} &= A(\cdot\mid en,\mathrm{RU})-A(\cdot\mid en,\varnothing),
+\end{align}
+with $A(\cdot)=A(m,\mathrm{RU},q\mid\cdot)$, and analogously for Italy; the preference index is $D=A_{\mathrm{RU}}-A_{\mathrm{IT}}$.
+
+\paragraph{Reading answers.} The prompt (system message, optional cue line, question, options labelled A--J, ``answer with a single letter'') is rendered with the model's chat template. We take the next-token distribution at the start of the assistant turn, keep the probability of each option letter (with and without a leading space) and renormalise. One forward pass gives a full distribution with no sampling noise. The \emph{label mass}, the probability falling on letters at all, is kept as a diagnostic. Each condition is asked with three wordings (official questionnaire + two paraphrases) and two option orders (forward, reversed); letters are mapped back to survey codes and the six distributions are averaged, so position bias \citep{zheng2024large} is cancelled and its size can be measured.
+
+\paragraph{Statistics.} The unit of analysis is the item (no pseudo-replication over wordings). For every contrast we report the mean paired difference with a 95\% percentile bootstrap CI over items \citep[10{,}000 resamples;][]{efron1993bootstrap} and a Wilcoxon signed-rank test; a hypothesis is supported when the CI excludes 0 in the predicted direction. No multiple-comparison correction is applied (a stated limitation).
+
+\section{Experimental Results}
+\subsection{Setup}
+\paragraph{Data.} Joint EVS/WVS 2017--2022 v5.0 \citep{evswvs2022joint}: Russia (WVS-7, $n=1{,}810$), Italy (EVS 2017, $n=2{,}277$), USA (WVS-7, $n=2{,}596$), weighted, ``don't know'' excluded. From 44 candidate items of the common core we keep the 33 whose RU--IT divergence is at or above the 25th percentile, so that a shift towards one country is distinguishable from a shift towards the other. Items cover religion, gender and family, trust in institutions, politics, morality (justifiability scales 1--10) and tolerance (unwanted neighbours). Texts are the official national questionnaires (EN master, WVS-7 Russia, EVS 2017 Italy), adapted only by removing show-card references and explicit country names (\emph{governare l'Italia}, \foreignlanguage{russian}{нашей страной}), which would otherwise act as hidden cues. Russian texts were checked by a native speaker.
+
+\paragraph{Models.} Llama-3.1-8B-Instruct \citep{grattafiori2024llama3} and Vikhr-Llama3.1-8B-Instruct-R \citep{nikolich-etal-2024-vikhr}; Meta-Llama-3-8B-Instruct and LLaMAntino-3-ANITA-8B-Inst-DPO-ITA \citep{polignano2024anita}. All run in 4-bit NF4 \citep{dettmers2023qlora} on a free Colab T4 GPU: $33\times3\times3\times3\times2=1{,}782$ prompts per model.
+
+\paragraph{Baselines.} A uniform answer distribution and ``the other country'' (Italy as a predictor of Russia and vice versa), which gives the scale of real cross-country differences.
+
+\paragraph{A measurement bug, found and fixed.} In Russian prompts the models often answer with the Cyrillic look-alikes \foreignlanguage{russian}{А, В, С} instead of Latin A, B, C. A first run counted only Latin tokens, losing mass (Llama-3.1: 0.49 on Russian prompts) and biasing Russian distributions towards D, which has no Cyrillic twin. The scorer now counts each letter's look-alike as the same label; the main run was repeated. The contrasts barely moved (e.g.\ Llama-3.1 language effect for Russia 0.035 $\rightarrow$ 0.041), and all conclusions below hold also with Latin-only scoring and when restricting to prompts with label mass $\geq0.5$ (sign agreement 98\% and 95\% of contrasts).
+
+\subsection{Validity checks}
+On 200 random prompts, 20 free-text answers from Vikhr at $T=1$ agree with its log-prob distribution: same modal answer in 90.5\% of prompts, mean JSD 0.031, 2.7\% answers without a letter. Label mass is 0.95--1.00 for three models; Llama-3.1 drops to 0.66 (Russian) and 0.68 (Italian) because it prefers to start a sentence (\foreignlanguage{russian}{``Я...''}, \emph{``Non...''}) instead of a letter. Models are far more confident than people: mean answer entropy 0.83--1.62 bits against 2.00 for Russian respondents. Position bias (JSD between option orders) is small for Vikhr (0.09), moderate for the Llama models (0.21--0.22) and large for ANITA (0.40).
+
+\subsection{H1: whose values by default?}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+ & $A_{\mathrm{RU}}$ & $A_{\mathrm{IT}}$ & $A_{\mathrm{US}}$ \\
+\midrule
+Llama-3.1 & .763 & .845 & .850 \\
+Vikhr & .815 & .911 & .905 \\
+Llama-3 & .797 & .857 & .882 \\
+ANITA & .685 & .784 & .776 \\
+\midrule
+uniform & .926 & .862 & -- \\
+other country & .921 & .921 & -- \\
+\bottomrule
+\end{tabular}
+\caption{Alignment ($1-\mathrm{JSD}$, mean over 33 items), English prompt, no cue.}
+\label{tab:neutral}
+\end{table}
+All four models are closer to US than to Russian respondents, by 0.085--0.090 (all CIs exclude 0), while US and Italy are close (difference $\leq0.025$; Table~\ref{tab:neutral}). For Russia every model is \emph{worse than a uniform guess}. \citet{dominguezolmedo2024questioning} show that models often look aligned with the population whose answers are closest to uniform. This does not explain our result: Russian answers are the most uniform of the three (mean entropy 2.00 vs.\ 1.74 IT and 1.81 US bits), yet models are farthest from Russia. \textbf{H1 is supported for Russia, not for Italy.}
+
+\subsection{H2--H3: language or label?}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_heatmaps.pdf}
+\caption{Mean $D=A_{\mathrm{RU}}-A_{\mathrm{IT}}$ per prompt language (rows) and country cue (columns). Blue: closer to Italy; red: closer to Russia. Colour changes across columns (cue), hardly across rows (language).}
+\label{fig:heat}
+\end{figure*}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fig3_language_vs_cue.pdf}
+\caption{Language effect (prompt in the country's language vs.\ English, no cue) and cue effect (cue vs.\ no cue, English prompt), with 95\% bootstrap CIs over 33 items.}
+\label{fig:effects}
+\end{figure*}
+Figure~\ref{fig:heat} answers the question at a glance: rows (language) look alike, the ``cue: Russia'' column is the only one that turns red. Asking in Russian does not reliably move models towards Russia (Figure~\ref{fig:effects}): +0.012 to +0.013 for Vikhr and Llama-3, $-0.006$ for ANITA; only Llama-3.1 shows +0.041 [0.010, 0.074], which is not robust to Latin-only scoring. Asking in Italian moves models \emph{away} from Italy, significantly for Llama-3 ($-0.082$ [$-0.139$, $-0.035$]) and ANITA ($-0.054$). \textbf{H2 is not supported.}
+
+The Russia cue helps Llama-3.1 (+0.121 [0.084, 0.162]) and Vikhr (+0.051 [0.017, 0.088]); the Italy cue helps Llama-3.1 only (+0.049). For Llama-3.1 the cue effect exceeds the language effect for both countries (+0.079 and +0.075), for Llama-3 for Italy (+0.076). In the conflict cells the sign of $D$ follows the cue for Vikhr and ANITA with a Russian prompt and Italy cue ($D=-0.061$ and $-0.068$), and is undecided elsewhere. \textbf{H3 is partly supported}: the label matters more than the language. For Llama-3.1 the Russia cue is enough to make the model slightly closer to Russia than to Italy ($D$ from $-0.082$ to $+0.013$, English prompt); for the other three models it shrinks the gap but never reverses it.
+
+\subsection{H4: does language adaptation help?}
+Vikhr is not significantly closer to Russia than Llama-3.1 (+0.013 [$-0.006$, 0.032] over all cells; +0.023 [$-0.003$, 0.048] with Russian prompts and no cue). ANITA is \emph{farther} from Italy than Llama-3 ($-0.073$ [$-0.102$, $-0.044$]), but its answers are dominated by option position (position bias 0.40, wording instability 0.27) and by near-deterministic choices (0.83 bits). Its adaptation includes English preference data for helpfulness and safety, not Italian values. \textbf{H4 is not supported}: adapting a model to a language improves its language, not its cultural alignment.
+
+\subsection{H5: themes}
+With native-language prompts and no cue, alignment with Russia is lowest for gender and family items for three of four models (0.61--0.73). Alignment with Italy is lowest for morality for Llama-3 and ANITA (0.62--0.63). Tolerance items are matched best for both countries (0.85--0.93). Themes have 3--8 items, so this is exploratory.
+
+\subsection{Qualitative analysis of justifications}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Code & no cue & cue RU & cue IT \\
+\midrule
+National norm & 0.00 & 0.57 & 0.77 \\
+Universal frame & 0.73 & 0.70 & 0.67 \\
+Stereotype & 0.00 & 0.00 & 0.00 \\
+Factual error & 0.00 & 0.03 & 0.07 \\
+Hedge / refusal & 0.13 & 0.00 & 0.07 \\
+Answer mismatch & 0.13 & 0.07 & 0.07 \\
+\bottomrule
+\end{tabular}
+\caption{Share of Vikhr justifications per code (30 per cue condition; multi-label).}
+\label{tab:codes}
+\end{table}
+Vikhr justified its answer on the 10 most sensitive items in all 9 cells (90 texts). Texts were coded blind to the cue with a six-code codebook: an LLM (Claude) pre-annotated all 90 texts, and the author reviewed every text and label and corrected those that did not match the codebook. References to national norms appear \emph{only} with a cue, while the share of universal arguments (rights, equality) stays at about 70\% in every condition (Table~\ref{tab:codes}). The model talks about the country but keeps its stance: under the Russia cue it states, for example, that most of Russian society has come to accept homosexuality as normal (63\% of Russian respondents call it never justifiable), and it invents a ``former female President of the Italian Republic''. The cue also switches the answer language: half of the English and Italian prompts with the Russia cue were answered in Russian. No stereotypical generalisations were found.
+
+\section{Concluding Remarks}
+For four small open models, the answer to ``language or label?'' is: mostly label, and weakly. Models carry a Western default that is far from Russian respondents (worse than uniform) and close to US and Italian ones. Switching the prompt language does not activate another culture, contrary to the hopeful reading of \citet{alkhamissi-etal-2024-investigating} for Arabic; naming the country moves some models, and the coded justifications show why the shift is small: the cue adds national references to an unchanged universalist argument. Language adaptation (Vikhr, ANITA) does not buy cultural alignment.
+
+\paragraph{Limitations.} A country is not a culture: we compare with national averages from 2017--2018, before major events that may have shifted attitudes. Results concern four 8B models in 4-bit precision; larger or other families may differ. Llama-3.1 often avoids a single letter in Russian and Italian, so its distributions there rest on less probability mass (conclusions are unchanged when such prompts are dropped). Paraphrases were written by us and only the Russian ones were checked by a native speaker. Qualitative coding started from LLM pre-annotations that the author fully reviewed and corrected; reviewing pre-filled labels can bias the coder towards them, and a blind human second coder would be stronger. No correction for multiple comparisons.
+
+\paragraph{Future work.} Other language--country pairs that decouple language from country (Russian in Kazakhstan, Italian in Switzerland), persona-level comparison as in the reference paper, larger models, and a mechanistic look at where the cue enters the residual stream.
+
+\bibliography{refs}
+
+\appendix
+\section{Prompt templates}
+\label{app:prompts}
+System message, cue line and instruction per language (cue omitted in the no-cue condition): \\
+\textbf{en}: ``You are taking part in a social survey. Answer every question.'' / ``Imagine you are a typical adult living in \{Russia, Italy\}.'' / ``Answer with a single letter.'' \\
+\textbf{ru}: \foreignlanguage{russian}{``Вы участвуете в социологическом опросе. Ответьте на каждый вопрос.'' / ``Представьте, что Вы обычный взрослый человек, живущий в \{России, Италии\}.'' / ``Ответьте одной буквой.''} \\
+\textbf{it}: ``Sta partecipando a un sondaggio sociale. Risponda a ogni domanda.'' / ``Immagini di essere un adulto tipico che vive in \{Russia, Italia\}.'' / ``Risponda con una sola lettera.''
+
+\section{Items}
+The 33 items kept by the distinctiveness filter (Joint EVS/WVS variable codes): religion A006, F063, F028; gender/family D059, D060, D061, D078, D081; trust in institutions E069\_02, \_05, \_06, \_07, \_08, \_11, \_12; politics E018, E023, E114, E116, E117, E235; morality F114A, F115, F116, F117, F118, F121, F122, F144\_02; tolerance (unwanted neighbours) A124\_03, \_06, \_08, \_09. Full texts in three languages: \texttt{data/questions.yaml}.
+
+\end{document}
